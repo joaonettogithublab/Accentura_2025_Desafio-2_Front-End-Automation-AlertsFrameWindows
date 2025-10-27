@@ -1,0 +1,4 @@
+com\desafio\ui\pages\BrowserWindowsPage.class
+com\desafio\ui\steps\BrowserWindowsSteps.class
+com\desafio\runner\RunCucumberTest.class
+com\desafio\hooks\WebDriverSetup.class
